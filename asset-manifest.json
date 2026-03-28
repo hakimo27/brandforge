@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/brandforge/static/css/main.5fe24843.css",
+    "main.js": "/brandforge/static/js/main.8a0cb199.js",
+    "static/js/239.ddf2fc4c.chunk.js": "/brandforge/static/js/239.ddf2fc4c.chunk.js",
+    "static/js/762.c65169c3.chunk.js": "/brandforge/static/js/762.c65169c3.chunk.js",
+    "static/js/213.628bb239.chunk.js": "/brandforge/static/js/213.628bb239.chunk.js",
+    "static/js/732.9d495dcc.chunk.js": "/brandforge/static/js/732.9d495dcc.chunk.js",
+    "index.html": "/brandforge/index.html",
+    "main.5fe24843.css.map": "/brandforge/static/css/main.5fe24843.css.map",
+    "main.8a0cb199.js.map": "/brandforge/static/js/main.8a0cb199.js.map",
+    "239.ddf2fc4c.chunk.js.map": "/brandforge/static/js/239.ddf2fc4c.chunk.js.map",
+    "762.c65169c3.chunk.js.map": "/brandforge/static/js/762.c65169c3.chunk.js.map",
+    "213.628bb239.chunk.js.map": "/brandforge/static/js/213.628bb239.chunk.js.map",
+    "732.9d495dcc.chunk.js.map": "/brandforge/static/js/732.9d495dcc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5fe24843.css",
+    "static/js/main.8a0cb199.js"
+  ]
+}
